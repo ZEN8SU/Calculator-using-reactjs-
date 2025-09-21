@@ -23,12 +23,15 @@ const onButtonClick = (ButtonText) =>{
 
 
 return(
+  <div className = {styles.calculatorWrapper}>
   <div className={styles.calculator} >
    <Display displayValue = {CalVal}></Display>
 <ButtonsContainer onButtonClick = {onButtonClick}></ButtonsContainer>
   
   </div>
-)
+
+  </div>
+);
 }
 
 export default App;

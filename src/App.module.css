@@ -12,3 +12,12 @@
   height: 450px; /* Added to provide enough vertical space */
 }
 
+.calculatorWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* Full viewport height to center vertically */
+  width: 100%; /* Ensure it spans the full width */
+  margin: 0; /* Remove any default margins */
+  padding: 0; /* Remove any default padding */
+}
